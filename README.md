@@ -80,4 +80,4 @@ Ramco Institute of Technology
 
 ## Project Output
 
-![Toll Gate Management System Output](Output.png)
+![Toll Gate Management System Output](https://github.com/953625243051-stack/Toll-Gate-Management-System/blob/main/Output.png?raw=true)
