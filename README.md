@@ -80,4 +80,4 @@ Ramco Institute of Technology
 
 ## Project Output
 
-![Toll Gate Management System Output](output.png)
+![Toll Gate Management System Output](Output.png)
