@@ -77,6 +77,7 @@ Ramco Institute of Technology
 
 ⭐ If you find this project useful, feel free to explore the repository!
 
+
 ## Project Output
 
 ![Toll Gate Management System Output](output.png)
